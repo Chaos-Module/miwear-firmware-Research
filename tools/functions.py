@@ -104,7 +104,9 @@ def direct_calls(info, d):
     info["thumb_blocks"] = occupied.tolist()
     mask = np.isin(src // 16384, occupied) & np.isin(dst // 16384, occupied)
     calls = {}
-    for site, target, has_push in zip(src[mask].tolist(), dst[mask].tolist(), push[mask].tolist()):
+    for site, target, has_push in zip(
+        src[mask].tolist(), dst[mask].tolist(), push[mask].tolist(), strict=True
+    ):
         if target not in calls:
             calls[target] = [0, site, has_push]
         calls[target][0] += 1
@@ -203,11 +205,22 @@ def analyze_functions(info, d):
     cs = Cs(CS_ARCH_ARM, CS_MODE_THUMB | CS_MODE_MCLASS)
     rows = []
     offsets = sorted(hits)
-    for pos, stop in zip(offsets, offsets[1:] + [len(d)]):
+    for pos, stop in zip(offsets, offsets[1:] + [len(d)], strict=True):
         sig = fingerprint(cs, d, pos, stop)
         if not sig:
             continue
         count, norm, bytehash, span, branches = sig
+        if info["format"] == "elf":
+            region = next(
+                r
+                for r in info["code_maps"]
+                if r["file_offset"] <= pos < r["file_offset"] + r["size"]
+            )
+            branches = [
+                [site, to]
+                for site, to in branches
+                if region["file_offset"] <= to < region["file_offset"] + region["size"]
+            ]
         ev = []
         if pos in ex:
             ev.append({"unwind_record_offset": ex[pos]})

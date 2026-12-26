@@ -1,4 +1,8 @@
 {
+  "services_added": [],
+  "services_removed": [],
+  "registration_labels_added": [],
+  "registration_labels_removed": [],
   "device": "P67",
   "from": "4.103.053",
   "to": "4.103.060",
@@ -23,9 +27,9 @@
   "unique_keys_removed": 0,
   "rename_candidates": 0,
   "module_changes": {
-    "changed": 139,
-    "added": 47,
-    "removed": 4
+    "changed": 3819,
+    "added": 1013,
+    "removed": 1438
   },
   "abi_differences": [],
   "shared_hook_keys": 203,

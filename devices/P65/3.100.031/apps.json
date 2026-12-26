@@ -1,0 +1,155 @@
+[
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_resource.bin!quickapp/com.ximalaya.wearsmart.release.7.4.0.rpk!manifest.json",
+    "binary_sha256": "0bd2ffdf920e022064356ff5072fbdd5af96d6ef143a2ddc5629c6a853b4ef64",
+    "confidence": "confirmed",
+    "package": "com.ximalaya.wearsmart",
+    "versionName": "7.4.0",
+    "versionCode": 74,
+    "minPlatformVersion": 1100,
+    "minAPILevel": 1,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.router",
+      "system.audio",
+      "system.prompt",
+      "system.device",
+      "system.storage",
+      "system.fetch",
+      "system.file",
+      "system.network"
+    ]
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_resource.bin!quickapp/com.xiaomi.smarthome.watch.1.0.3.rpk!manifest.json",
+    "binary_sha256": "5a20982aa958442099f4c3c5a5a6e0891e8f3bde967612425a0624b072d6cd46",
+    "confidence": "confirmed",
+    "package": "com.xiaomi.smarthome.watch",
+    "versionName": "1.0.3",
+    "versionCode": 4,
+    "minPlatformVersion": 1000,
+    "minAPILevel": 1,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.router",
+      "system.prompt",
+      "system.internal.messagecenter",
+      "system.storage",
+      "system.device"
+    ]
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_resource.bin!quickapp/com.tencent.wechatrtos.release.1.1.0.rpk!manifest.json",
+    "binary_sha256": "c6cd2d303b5821e61414820ca5e7d5cd234233587d820990df6a370fd970bd2c",
+    "confidence": "confirmed",
+    "package": "com.tencent.wechatrtos",
+    "versionName": "1.1.0",
+    "versionCode": 2,
+    "minPlatformVersion": 1070,
+    "minAPILevel": 1,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.router",
+      "system.prompt",
+      "system.brightness",
+      "system.app",
+      "system.device",
+      "system.configuration",
+      "system.storage"
+    ]
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_resource.bin!quickapp/com.netease.vela.release.1.0.45.rpk!manifest.json",
+    "binary_sha256": "1c88310bd716ff4ce86027c49e20ab2c6529738ce1b4dc5996d3a2a05b72d43d",
+    "confidence": "confirmed",
+    "package": "com.netease.vela",
+    "versionName": "1.0.45",
+    "versionCode": 45,
+    "minPlatformVersion": 1000,
+    "minAPILevel": 1,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.router",
+      "system.fetch",
+      "system.storage",
+      "system.device",
+      "system.audio",
+      "system.request",
+      "system.file",
+      "system.network",
+      "system.prompt",
+      "system.cipher",
+      "system.app"
+    ]
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_resource.bin!quickapp/com.bcz.watch.release.1.0.11.rpk!manifest.json",
+    "binary_sha256": "8c506af73b432f7c757ebfb007c07118ed54f7795b01d9a94223474b2c823dc4",
+    "confidence": "confirmed",
+    "package": "com.bcz.watch",
+    "versionName": "1.0.11",
+    "versionCode": 12,
+    "minPlatformVersion": 1000,
+    "minAPILevel": 1,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.audio",
+      "system.router",
+      "system.file",
+      "system.prompt",
+      "system.storage",
+      "system.device",
+      "system.brightness",
+      "system.fetch",
+      "system.storage"
+    ]
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_resource.bin!quickapp/com.baidu.BaiduMap.release.3.3.rpk!manifest.json",
+    "binary_sha256": "ddb984b9fc0baeab97965b87ca34b32aece4fc440764aa423bcb8e4e3552a994",
+    "confidence": "confirmed",
+    "package": "com.baidu.BaiduMap",
+    "versionName": "3.3",
+    "versionCode": 21,
+    "minPlatformVersion": 1000,
+    "minAPILevel": null,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.router",
+      "system.fetch",
+      "system.storage",
+      "system.app",
+      "system.file",
+      "system.audio",
+      "system.request",
+      "system.device",
+      "system.interconnect",
+      "system.brightness",
+      "system.vibrator"
+    ]
+  }
+]

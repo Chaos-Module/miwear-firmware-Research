@@ -1,15 +1,20 @@
 {
   "container_format": "MiWear-outer",
-  "extracted_objects": 1138,
-  "expanded_bytes": 256361062,
+  "extracted_objects": 6908,
+  "expanded_bytes": 322871011,
   "formats": {
     "MiWear-outer": 1,
     "bes-image": 5,
     "romfs": 5,
     "text": 18,
-    "data": 845,
+    "data": 4327,
     "MiWear-table": 1,
     "zip": 258,
+    "watchface": 15,
+    "gettext-mo": 3,
+    "egmi": 55,
+    "jpeg": 1617,
+    "tzif": 598,
     "font": 6
   },
   "errors": []

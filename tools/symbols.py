@@ -93,7 +93,7 @@ def demangle(names):
         timeout=15,
         check=True,
     )
-    return {a: b for a, b in zip(names, result.stdout.splitlines()) if a != b}
+    return {a: b for a, b in zip(names, result.stdout.splitlines(), strict=True) if a != b}
 
 
 def symbol_rows(row, info, bindings, by_off):

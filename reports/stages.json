@@ -1,0 +1,128 @@
+[
+  {
+    "stage": "unpack",
+    "firmware": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "device": "N67",
+    "version": "3.1.190",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "device": "P65",
+    "version": "3.100.031",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+    "device": "Q66",
+    "version": "4.100.211",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+    "device": "Q66",
+    "version": "4.100.179",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "device": "O66",
+    "version": "3.1.33",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+    "device": "O66",
+    "version": "3.1.28",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "device": "P67",
+    "version": "3.101.043",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+    "device": "P67",
+    "version": "4.103.053",
+    "status": "done"
+  },
+  {
+    "stage": "unpack",
+    "firmware": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+    "device": "P67",
+    "version": "4.103.060",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "device": "N67",
+    "version": "3.1.190",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "device": "P65",
+    "version": "3.100.031",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+    "device": "Q66",
+    "version": "4.100.211",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+    "device": "Q66",
+    "version": "4.100.179",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "device": "O66",
+    "version": "3.1.33",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+    "device": "O66",
+    "version": "3.1.28",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "device": "P67",
+    "version": "3.101.043",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+    "device": "P67",
+    "version": "4.103.053",
+    "status": "done"
+  },
+  {
+    "stage": "code",
+    "firmware": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+    "device": "P67",
+    "version": "4.103.060",
+    "status": "done"
+  }
+]

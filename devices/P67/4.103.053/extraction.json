@@ -1,15 +1,20 @@
 {
   "container_format": "zip",
-  "extracted_objects": 6221,
-  "expanded_bytes": 524224488,
+  "extracted_objects": 18088,
+  "expanded_bytes": 746804362,
   "formats": {
     "zip": 1,
     "text": 65,
     "bes-image": 1,
     "romfs": 5,
-    "data": 5352,
+    "data": 9202,
     "elf": 3,
+    "watchface": 17,
     "empty": 2,
+    "lvgl-image": 4677,
+    "image-data": 2721,
+    "tzif": 599,
+    "gettext-mo": 3,
     "font": 13,
     "png": 11,
     "jpeg": 769

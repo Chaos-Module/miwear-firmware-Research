@@ -13,3 +13,7 @@ __pycache__/
 *.part
 .env*
 .pytest_cache/
+
+.ruff_cache/
+*.bundle
+*.log

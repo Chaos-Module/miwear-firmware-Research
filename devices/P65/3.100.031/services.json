@@ -1,0 +1,102 @@
+[
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rc.sysinit",
+    "binary_sha256": "b270e369288451b820236223f104ec9ee571a06656cf7933b63bda612541dd9c",
+    "confidence": "confirmed",
+    "line": 6,
+    "command": "offline_log",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rc.sysinit",
+    "binary_sha256": "b270e369288451b820236223f104ec9ee571a06656cf7933b63bda612541dd9c",
+    "confidence": "confirmed",
+    "line": 11,
+    "command": "kvdbd",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rc.sysinit",
+    "binary_sha256": "b270e369288451b820236223f104ec9ee571a06656cf7933b63bda612541dd9c",
+    "confidence": "confirmed",
+    "line": 12,
+    "command": "miwear_rtc_checker",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rc.sysinit",
+    "binary_sha256": "b270e369288451b820236223f104ec9ee571a06656cf7933b63bda612541dd9c",
+    "confidence": "confirmed",
+    "line": 13,
+    "command": "chargerd",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rcS",
+    "binary_sha256": "fcf7c33da1e44e5e73eb4bcaf46354dd774454b98bd2ac05478497ca2815768a",
+    "confidence": "confirmed",
+    "line": 3,
+    "command": "bluetoothd",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rcS",
+    "binary_sha256": "fcf7c33da1e44e5e73eb4bcaf46354dd774454b98bd2ac05478497ca2815768a",
+    "confidence": "confirmed",
+    "line": 9,
+    "command": "miwear_bluetooth",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rcS",
+    "binary_sha256": "fcf7c33da1e44e5e73eb4bcaf46354dd774454b98bd2ac05478497ca2815768a",
+    "confidence": "confirmed",
+    "line": 12,
+    "command": "nfc_stack_bridge",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rcS",
+    "binary_sha256": "fcf7c33da1e44e5e73eb4bcaf46354dd774454b98bd2ac05478497ca2815768a",
+    "confidence": "confirmed",
+    "line": 13,
+    "command": "miconnect",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rcS",
+    "binary_sha256": "fcf7c33da1e44e5e73eb4bcaf46354dd774454b98bd2ac05478497ca2815768a",
+    "confidence": "confirmed",
+    "line": 16,
+    "command": "miwear",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "binary": "vela_ap.bin!romfs@2fea5c!init.d/rcS",
+    "binary_sha256": "fcf7c33da1e44e5e73eb4bcaf46354dd774454b98bd2ac05478497ca2815768a",
+    "confidence": "confirmed",
+    "line": 19,
+    "command": "setlogmask",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  }
+]

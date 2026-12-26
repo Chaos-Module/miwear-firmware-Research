@@ -1,0 +1,101 @@
+[
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.n67cn-v3.1.190-5a75fc0d/miwear.watch.n67cn_v3.1.190_full_77174e6a.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 50330500,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o66tc-v3.1.28-de5aeaa5/miwear.watch.o66tc_v3.1.28_full_03ac3e2b.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 54396577,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o66tc-v3.1.33-bd49d159/miwear.watch.o66tc_v3.1.33_full_1426746f.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 54396985,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.100.031-8b23c927/miwear.watch.p65_v3.100.031_full_29136140.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 120043876,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67tc-v3.101.043-feeb89d7/miwear.watch.p67tc_v3.101.043_full_a4ce8564.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 90739541,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67tc-v4.103.053-e5c72597/miwear.watch.p67tc_v4.103.053_full_4df172ed.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 111771847,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67tc-v4.103.060-baf6701a/miwear.watch.p67tc_v4.103.060_full_722993fb.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 111812378,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66u-v4.100.179-a88f0ed5/miwear.watch.q66u_v4.100.179_full_a93678a9.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 66683899,
+        "resume": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66u-v4.100.211-18655eb2/miwear.watch.q66u_v4.100.211_full_ccb3eabf.bin",
+    "events": [
+      {
+        "http": "200",
+        "exit_code": 0,
+        "bytes": 66960050,
+        "resume": false
+      }
+    ]
+  }
+]

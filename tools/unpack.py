@@ -113,6 +113,11 @@ def romfs(data):
 
 
 def classify(d, name):
+    import resources
+
+    kind = resources.resource_type(d)
+    if kind:
+        return kind
     if d.startswith(b"`ZZ~"):
         return "MiWear-outer"
     if d.startswith(b"ZZZ~"):
@@ -250,7 +255,7 @@ def process(row):
         require(path not in seen, "duplicate path")
         seen.add(path)
         name = path.split("!")[-1].split("/")[-1]
-        kind = classify(d, name)
+        kind = "image-data" if loc.get("method") == "lvgl" else classify(d, name)
         digest = sha(d)
         if depth:
             save_blob(d, digest)
@@ -286,6 +291,20 @@ def process(row):
                 "romfs": romfs,
             }[kind](d):
                 child(n, data, meta)
+        elif kind in ("egmi", "watchface"):
+            from resources import egmi, watchface
+
+            for child_name, sub, entry in (egmi if kind == "egmi" else watchface)(d):
+                child(child_name, sub, entry)
+        elif kind == "lvgl-image":
+            from resources import lvgl
+
+            fields, pixels = lvgl(d, MAX_BYTES - total)
+            rec["lvgl"] = fields
+            if pixels is not None:
+                child(
+                    "decoded", pixels, dict(method="lvgl", compression=fields["compression_method"])
+                )
         elif kind == "zip":
             with zipfile.ZipFile(io.BytesIO(d)) as z:
                 require(len(z.filelist) <= MAX_OBJECTS, "ZIP count limit")

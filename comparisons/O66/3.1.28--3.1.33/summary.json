@@ -1,4 +1,8 @@
 {
+  "services_added": [],
+  "services_removed": [],
+  "registration_labels_added": [],
+  "registration_labels_removed": [],
   "device": "O66",
   "from": "3.1.28",
   "to": "3.1.33",

@@ -1,0 +1,24 @@
+[
+  {
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "binary": "quickapp.bin!com.xiaomi.smarthome.watch.1.0.1.rpk!manifest.json",
+    "binary_sha256": "4bb4c043157f4cbce3e9a855bbf5ad4fa8e958d501c66c9a27949dea2ccc8b13",
+    "confidence": "confirmed",
+    "package": "com.xiaomi.smarthome.watch",
+    "versionName": "1.0.1",
+    "versionCode": 2,
+    "minPlatformVersion": 1000,
+    "minAPILevel": 1,
+    "deviceTypeList": [
+      "watch"
+    ],
+    "source": "RPK manifest",
+    "features": [
+      "system.router",
+      "system.prompt",
+      "system.internal.messagecenter",
+      "system.storage",
+      "system.device"
+    ]
+  }
+]

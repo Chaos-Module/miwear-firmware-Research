@@ -1,5 +1,9 @@
 [
   {
+    "services_added": [],
+    "services_removed": [],
+    "registration_labels_added": [],
+    "registration_labels_removed": [],
     "device": "Q66",
     "from": "4.100.179",
     "to": "4.100.211",
@@ -24,8 +28,9 @@
     "unique_keys_removed": 0,
     "rename_candidates": 0,
     "module_changes": {
-      "changed": 61,
-      "added": 21
+      "changed": 298,
+      "added": 133,
+      "removed": 112
     },
     "abi_differences": [],
     "shared_hook_keys": 203,
@@ -33,6 +38,10 @@
     "signature_changes": null
   },
   {
+    "services_added": [],
+    "services_removed": [],
+    "registration_labels_added": [],
+    "registration_labels_removed": [],
     "device": "O66",
     "from": "3.1.28",
     "to": "3.1.33",
@@ -65,6 +74,82 @@
     "signature_changes": null
   },
   {
+    "services_added": [
+      "chargerd",
+      "kvstore_monitor",
+      "miwear_temp_monitor",
+      "nfcdaemon",
+      "sensor_middle_service",
+      "tp_state_bridge"
+    ],
+    "services_removed": [
+      "at_cmd",
+      "charger_manage",
+      "nfc_stack_bridge"
+    ],
+    "registration_labels_added": [
+      "add",
+      "add_service_info",
+      "add_service_listener",
+      "add_service_listener_another",
+      "bondable",
+      "channelgetlevel",
+      "channelgettag",
+      "channelgettype",
+      "channelsetlevel",
+      "channelsettag",
+      "channelsettype",
+      "clear",
+      "connect_bear",
+      "ctkd",
+      "devicegetlevel",
+      "devicesetlevel",
+      "du",
+      "finish",
+      "get_all_device_list",
+      "get_device_list",
+      "get_device_property",
+      "get_device_property_string",
+      "get_info",
+      "get_local_device_info",
+      "get_local_info",
+      "get_service_info",
+      "get_service_info_list",
+      "get_service_list",
+      "get_trusted_device_info",
+      "get_trusted_device_info_list",
+      "insconnect",
+      "le_iocap",
+      "lyra_version",
+      "mempool",
+      "message",
+      "mkfatfs",
+      "mouse_test",
+      "networking",
+      "persist.bluetooth.adapterInfo.",
+      "persist.bluetooth.blebonded.",
+      "persist.bluetooth.blegattDBhash.",
+      "persist.bluetooth.btbonded.",
+      "persist.bluetooth.whitelist.",
+      "ping",
+      "privacy",
+      "publish",
+      "quotaenv",
+      "release_device_list",
+      "release_service_list",
+      "remove_service_info",
+      "remove_service_listener",
+      "security",
+      "storage",
+      "update",
+      "uploadcrit",
+      "write_cmd",
+      "write_signed"
+    ],
+    "registration_labels_removed": [
+      "dd",
+      "setfilter"
+    ],
     "device": "P67",
     "from": "3.101.043",
     "to": "4.103.053",
@@ -89,9 +174,9 @@
     "unique_keys_removed": 203,
     "rename_candidates": 0,
     "module_changes": {
-      "changed": 1479,
-      "added": 1719,
-      "removed": 1352
+      "changed": 6766,
+      "added": 5117,
+      "removed": 3620
     },
     "abi_differences": [
       {
@@ -141,6 +226,82 @@
     "signature_changes": null
   },
   {
+    "services_added": [
+      "chargerd",
+      "kvstore_monitor",
+      "miwear_temp_monitor",
+      "nfcdaemon",
+      "sensor_middle_service",
+      "tp_state_bridge"
+    ],
+    "services_removed": [
+      "at_cmd",
+      "charger_manage",
+      "nfc_stack_bridge"
+    ],
+    "registration_labels_added": [
+      "add",
+      "add_service_info",
+      "add_service_listener",
+      "add_service_listener_another",
+      "bondable",
+      "channelgetlevel",
+      "channelgettag",
+      "channelgettype",
+      "channelsetlevel",
+      "channelsettag",
+      "channelsettype",
+      "clear",
+      "connect_bear",
+      "ctkd",
+      "devicegetlevel",
+      "devicesetlevel",
+      "du",
+      "finish",
+      "get_all_device_list",
+      "get_device_list",
+      "get_device_property",
+      "get_device_property_string",
+      "get_info",
+      "get_local_device_info",
+      "get_local_info",
+      "get_service_info",
+      "get_service_info_list",
+      "get_service_list",
+      "get_trusted_device_info",
+      "get_trusted_device_info_list",
+      "insconnect",
+      "le_iocap",
+      "lyra_version",
+      "mempool",
+      "message",
+      "mkfatfs",
+      "mouse_test",
+      "networking",
+      "persist.bluetooth.adapterInfo.",
+      "persist.bluetooth.blebonded.",
+      "persist.bluetooth.blegattDBhash.",
+      "persist.bluetooth.btbonded.",
+      "persist.bluetooth.whitelist.",
+      "ping",
+      "privacy",
+      "publish",
+      "quotaenv",
+      "release_device_list",
+      "release_service_list",
+      "remove_service_info",
+      "remove_service_listener",
+      "security",
+      "storage",
+      "update",
+      "uploadcrit",
+      "write_cmd",
+      "write_signed"
+    ],
+    "registration_labels_removed": [
+      "dd",
+      "setfilter"
+    ],
     "device": "P67",
     "from": "3.101.043",
     "to": "4.103.060",
@@ -165,9 +326,9 @@
     "unique_keys_removed": 203,
     "rename_candidates": 0,
     "module_changes": {
-      "changed": 1485,
-      "added": 1754,
-      "removed": 1344
+      "changed": 7078,
+      "added": 3831,
+      "removed": 2759
     },
     "abi_differences": [
       {
@@ -217,6 +378,10 @@
     "signature_changes": null
   },
   {
+    "services_added": [],
+    "services_removed": [],
+    "registration_labels_added": [],
+    "registration_labels_removed": [],
     "device": "P67",
     "from": "4.103.053",
     "to": "4.103.060",
@@ -241,9 +406,9 @@
     "unique_keys_removed": 0,
     "rename_candidates": 0,
     "module_changes": {
-      "changed": 139,
-      "added": 47,
-      "removed": 4
+      "changed": 3819,
+      "added": 1013,
+      "removed": 1438
     },
     "abi_differences": [],
     "shared_hook_keys": 203,

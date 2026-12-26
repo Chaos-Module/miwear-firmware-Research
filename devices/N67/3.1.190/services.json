@@ -1,0 +1,102 @@
+[
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rcS",
+    "binary_sha256": "0903070f7066bed8ec1ad7e3aa8e108d224bc4233cf4c66a2a18db2e138c23b3",
+    "confidence": "confirmed",
+    "line": 6,
+    "command": "miwear_bluetooth",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rcS",
+    "binary_sha256": "0903070f7066bed8ec1ad7e3aa8e108d224bc4233cf4c66a2a18db2e138c23b3",
+    "confidence": "confirmed",
+    "line": 9,
+    "command": "miwear_algo_service",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rcS",
+    "binary_sha256": "0903070f7066bed8ec1ad7e3aa8e108d224bc4233cf4c66a2a18db2e138c23b3",
+    "confidence": "confirmed",
+    "line": 10,
+    "command": "miwear_activity_service",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rcS",
+    "binary_sha256": "0903070f7066bed8ec1ad7e3aa8e108d224bc4233cf4c66a2a18db2e138c23b3",
+    "confidence": "confirmed",
+    "line": 11,
+    "command": "miwear_capture_service",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rcS",
+    "binary_sha256": "0903070f7066bed8ec1ad7e3aa8e108d224bc4233cf4c66a2a18db2e138c23b3",
+    "confidence": "confirmed",
+    "line": 12,
+    "command": "nfc_stack_bridge",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rcS",
+    "binary_sha256": "0903070f7066bed8ec1ad7e3aa8e108d224bc4233cf4c66a2a18db2e138c23b3",
+    "confidence": "confirmed",
+    "line": 14,
+    "command": "miwear",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rc.sysinit",
+    "binary_sha256": "cb7c329acd0e4abdf0b5291cf54c6130c15c03406f4f10e57898a6a124e9bcab",
+    "confidence": "confirmed",
+    "line": 10,
+    "command": "offline_log",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rc.sysinit",
+    "binary_sha256": "cb7c329acd0e4abdf0b5291cf54c6130c15c03406f4f10e57898a6a124e9bcab",
+    "confidence": "confirmed",
+    "line": 12,
+    "command": "kvdbd",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rc.sysinit",
+    "binary_sha256": "cb7c329acd0e4abdf0b5291cf54c6130c15c03406f4f10e57898a6a124e9bcab",
+    "confidence": "confirmed",
+    "line": 14,
+    "command": "charger_manage",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  },
+  {
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!init.d/rc.sysinit",
+    "binary_sha256": "cb7c329acd0e4abdf0b5291cf54c6130c15c03406f4f10e57898a6a124e9bcab",
+    "confidence": "confirmed",
+    "line": 15,
+    "command": "healthd",
+    "source": "background command in AP init",
+    "runtime_verified": false
+  }
+]
