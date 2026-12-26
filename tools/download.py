@@ -20,9 +20,7 @@ def check_sources(rows):
             or u.netloc != "github.com"
             or u.query
             or u.fragment
-            or not re.fullmatch(
-                r"/[\w.-]+/[\w.-]+/releases/download/[\w.-]+/[\w.-]+\.bin", u.path
-            )
+            or not re.fullmatch(r"/[\w.-]+/[\w.-]+/releases/download/[\w.-]+/[\w.-]+\.bin", u.path)
             or u.path.split("/")[-1] != r["filename"]
         ):
             raise ValueError("expected a GitHub release .bin asset")
@@ -111,9 +109,7 @@ def get(r, pins, offline=False):
                 ]
                 if resume:
                     args += ["-C", "-"]
-                p = subprocess.run(
-                    args + [key], capture_output=True, text=True, timeout=315
-                )
+                p = subprocess.run(args + [key], capture_output=True, text=True, timeout=315)
                 count = part.stat().st_size if part.exists() else None
                 events.append(
                     dict(
@@ -131,16 +127,12 @@ def get(r, pins, offline=False):
                 ):
                     part.replace(path)
                     break
-                if part.exists() and (
-                    count == size or p.returncode == 33 or p.stdout == "416"
-                ):
+                if part.exists() and (count == size or p.returncode == 33 or p.stdout == "416"):
                     part.unlink()
                 time.sleep(2**i)
             else:
                 raise ValueError("download failed HTTP, length or digest check")
-        record.update(
-            size_bytes=path.stat().st_size, sha256=checksum(path), verified=True
-        )
+        record.update(size_bytes=path.stat().st_size, sha256=checksum(path), verified=True)
         print(
             r["device"],
             r["version"],
@@ -158,9 +150,7 @@ def get(r, pins, offline=False):
 def download(rows, offline=False):
     check_sources(rows)
     pins = (
-        {r["source_url"]: r for r in read(LOCK) if r.get("release_sha256")}
-        if LOCK.exists()
-        else {}
+        {r["source_url"]: r for r in read(LOCK) if r.get("release_sha256")} if LOCK.exists() else {}
     )
     with ThreadPoolExecutor(4) as pool:
         records = list(pool.map(lambda r: get(r, pins, offline), rows))

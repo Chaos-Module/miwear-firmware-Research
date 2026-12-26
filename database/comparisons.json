@@ -1,0 +1,253 @@
+[
+  {
+    "device": "Q66",
+    "from": "4.100.179",
+    "to": "4.100.211",
+    "from_sha256": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+    "to_sha256": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+    "functions_before": 40835,
+    "functions_after": 41102,
+    "matched": 30743,
+    "moved": 22587,
+    "match_methods": {
+      "unique_table_and_name": 533,
+      "identical_module_and_offset": 7544,
+      "unique_normalized_prefix": 22666
+    },
+    "unmatched_before": 10092,
+    "unmatched_after": 10359,
+    "interface_pairs": 540,
+    "stable_prefixes": 539,
+    "changed_prefixes": 1,
+    "moved_interfaces": 537,
+    "unique_keys_added": 0,
+    "unique_keys_removed": 0,
+    "rename_candidates": 0,
+    "module_changes": {
+      "changed": 61,
+      "added": 21
+    },
+    "abi_differences": [],
+    "shared_hook_keys": 203,
+    "compatibility": "unknown",
+    "signature_changes": null
+  },
+  {
+    "device": "O66",
+    "from": "3.1.28",
+    "to": "3.1.33",
+    "from_sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+    "to_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "functions_before": 29370,
+    "functions_after": 29442,
+    "matched": 21960,
+    "moved": 18316,
+    "match_methods": {
+      "unique_table_and_name": 528,
+      "identical_module_and_offset": 2165,
+      "unique_normalized_prefix": 19267
+    },
+    "unmatched_before": 7410,
+    "unmatched_after": 7482,
+    "interface_pairs": 534,
+    "stable_prefixes": 531,
+    "changed_prefixes": 3,
+    "moved_interfaces": 534,
+    "unique_keys_added": 0,
+    "unique_keys_removed": 0,
+    "rename_candidates": 0,
+    "module_changes": {
+      "changed": 38
+    },
+    "abi_differences": [],
+    "shared_hook_keys": 203,
+    "compatibility": "unknown",
+    "signature_changes": null
+  },
+  {
+    "device": "P67",
+    "from": "3.101.043",
+    "to": "4.103.053",
+    "from_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "to_sha256": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+    "functions_before": 57443,
+    "functions_after": 52475,
+    "matched": 21406,
+    "moved": 16879,
+    "match_methods": {
+      "unique_table_and_name": 363,
+      "identical_module_and_offset": 4351,
+      "unique_normalized_prefix": 16692
+    },
+    "unmatched_before": 36037,
+    "unmatched_after": 31069,
+    "interface_pairs": 368,
+    "stable_prefixes": 278,
+    "changed_prefixes": 90,
+    "moved_interfaces": 368,
+    "unique_keys_added": 266,
+    "unique_keys_removed": 203,
+    "rename_candidates": 0,
+    "module_changes": {
+      "changed": 1479,
+      "added": 1719,
+      "removed": 1352
+    },
+    "abi_differences": [
+      {
+        "binary": "vela_resource.bin!prebuild/vela_factory.bin",
+        "field": "arm_attributes",
+        "before": {
+          "Tag_CPU_name": "8-M.MAIN",
+          "Tag_CPU_arch": "v8-M.mainline",
+          "Tag_CPU_arch_profile": "Microcontroller",
+          "Tag_THUMB_ISA_use": "Yes",
+          "Tag_FP_arch": "FPv5/FP-D16 for ARMv8",
+          "Tag_ABI_PCS_wchar_t": "4",
+          "Tag_ABI_FP_denormal": "Needed",
+          "Tag_ABI_FP_exceptions": "Needed",
+          "Tag_ABI_FP_number_model": "IEEE 754",
+          "Tag_ABI_align_needed": "8-byte",
+          "Tag_ABI_enum_size": "small",
+          "Tag_ABI_HardFP_use": "SP only",
+          "Tag_ABI_VFP_args": "VFP registers",
+          "Tag_ABI_optimization_goals": "Aggressive Size",
+          "Tag_CPU_unaligned_access": "v6",
+          "Tag_DSP_extension": "Allowed"
+        },
+        "after": {
+          "Tag_CPU_name": "8-M.MAIN",
+          "Tag_CPU_arch": "v8-M.mainline",
+          "Tag_CPU_arch_profile": "Microcontroller",
+          "Tag_THUMB_ISA_use": "Yes",
+          "Tag_FP_arch": "FPv5/FP-D16 for ARMv8",
+          "Tag_ABI_PCS_wchar_t": "4",
+          "Tag_ABI_FP_denormal": "Needed",
+          "Tag_ABI_FP_exceptions": "Needed",
+          "Tag_ABI_FP_number_model": "IEEE 754",
+          "Tag_ABI_align_needed": "8-byte",
+          "Tag_ABI_enum_size": "small",
+          "Tag_ABI_HardFP_use": "SP only",
+          "Tag_ABI_VFP_args": "VFP registers",
+          "Tag_ABI_optimization_goals": "Aggressive Size",
+          "Tag_CPU_unaligned_access": "v6",
+          "Tag_ABI_FP_16bit_format": "IEEE 754",
+          "Tag_DSP_extension": "Allowed"
+        }
+      }
+    ],
+    "shared_hook_keys": 203,
+    "compatibility": "unknown",
+    "signature_changes": null
+  },
+  {
+    "device": "P67",
+    "from": "3.101.043",
+    "to": "4.103.060",
+    "from_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "to_sha256": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+    "functions_before": 57443,
+    "functions_after": 54975,
+    "matched": 23292,
+    "moved": 18675,
+    "match_methods": {
+      "unique_table_and_name": 363,
+      "identical_module_and_offset": 4351,
+      "unique_normalized_prefix": 18578
+    },
+    "unmatched_before": 34151,
+    "unmatched_after": 31683,
+    "interface_pairs": 368,
+    "stable_prefixes": 278,
+    "changed_prefixes": 90,
+    "moved_interfaces": 368,
+    "unique_keys_added": 266,
+    "unique_keys_removed": 203,
+    "rename_candidates": 0,
+    "module_changes": {
+      "changed": 1485,
+      "added": 1754,
+      "removed": 1344
+    },
+    "abi_differences": [
+      {
+        "binary": "vela_resource.bin!prebuild/vela_factory.bin",
+        "field": "arm_attributes",
+        "before": {
+          "Tag_CPU_name": "8-M.MAIN",
+          "Tag_CPU_arch": "v8-M.mainline",
+          "Tag_CPU_arch_profile": "Microcontroller",
+          "Tag_THUMB_ISA_use": "Yes",
+          "Tag_FP_arch": "FPv5/FP-D16 for ARMv8",
+          "Tag_ABI_PCS_wchar_t": "4",
+          "Tag_ABI_FP_denormal": "Needed",
+          "Tag_ABI_FP_exceptions": "Needed",
+          "Tag_ABI_FP_number_model": "IEEE 754",
+          "Tag_ABI_align_needed": "8-byte",
+          "Tag_ABI_enum_size": "small",
+          "Tag_ABI_HardFP_use": "SP only",
+          "Tag_ABI_VFP_args": "VFP registers",
+          "Tag_ABI_optimization_goals": "Aggressive Size",
+          "Tag_CPU_unaligned_access": "v6",
+          "Tag_DSP_extension": "Allowed"
+        },
+        "after": {
+          "Tag_CPU_name": "8-M.MAIN",
+          "Tag_CPU_arch": "v8-M.mainline",
+          "Tag_CPU_arch_profile": "Microcontroller",
+          "Tag_THUMB_ISA_use": "Yes",
+          "Tag_FP_arch": "FPv5/FP-D16 for ARMv8",
+          "Tag_ABI_PCS_wchar_t": "4",
+          "Tag_ABI_FP_denormal": "Needed",
+          "Tag_ABI_FP_exceptions": "Needed",
+          "Tag_ABI_FP_number_model": "IEEE 754",
+          "Tag_ABI_align_needed": "8-byte",
+          "Tag_ABI_enum_size": "small",
+          "Tag_ABI_HardFP_use": "SP only",
+          "Tag_ABI_VFP_args": "VFP registers",
+          "Tag_ABI_optimization_goals": "Aggressive Size",
+          "Tag_CPU_unaligned_access": "v6",
+          "Tag_ABI_FP_16bit_format": "IEEE 754",
+          "Tag_DSP_extension": "Allowed"
+        }
+      }
+    ],
+    "shared_hook_keys": 203,
+    "compatibility": "unknown",
+    "signature_changes": null
+  },
+  {
+    "device": "P67",
+    "from": "4.103.053",
+    "to": "4.103.060",
+    "from_sha256": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+    "to_sha256": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+    "functions_before": 52475,
+    "functions_after": 54975,
+    "matched": 41283,
+    "moved": 25704,
+    "match_methods": {
+      "unique_table_and_name": 627,
+      "identical_module_and_offset": 15074,
+      "unique_normalized_prefix": 25582
+    },
+    "unmatched_before": 11192,
+    "unmatched_after": 13692,
+    "interface_pairs": 634,
+    "stable_prefixes": 634,
+    "changed_prefixes": 0,
+    "moved_interfaces": 634,
+    "unique_keys_added": 0,
+    "unique_keys_removed": 0,
+    "rename_candidates": 0,
+    "module_changes": {
+      "changed": 139,
+      "added": 47,
+      "removed": 4
+    },
+    "abi_differences": [],
+    "shared_hook_keys": 203,
+    "compatibility": "unknown",
+    "signature_changes": null
+  }
+]

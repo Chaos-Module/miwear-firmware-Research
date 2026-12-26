@@ -1,0 +1,76 @@
+{
+  "device": "P67",
+  "from": "3.101.043",
+  "to": "4.103.060",
+  "from_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+  "to_sha256": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+  "functions_before": 57443,
+  "functions_after": 54975,
+  "matched": 23292,
+  "moved": 18675,
+  "match_methods": {
+    "unique_table_and_name": 363,
+    "identical_module_and_offset": 4351,
+    "unique_normalized_prefix": 18578
+  },
+  "unmatched_before": 34151,
+  "unmatched_after": 31683,
+  "interface_pairs": 368,
+  "stable_prefixes": 278,
+  "changed_prefixes": 90,
+  "moved_interfaces": 368,
+  "unique_keys_added": 266,
+  "unique_keys_removed": 203,
+  "rename_candidates": 0,
+  "module_changes": {
+    "changed": 1485,
+    "added": 1754,
+    "removed": 1344
+  },
+  "abi_differences": [
+    {
+      "binary": "vela_resource.bin!prebuild/vela_factory.bin",
+      "field": "arm_attributes",
+      "before": {
+        "Tag_CPU_name": "8-M.MAIN",
+        "Tag_CPU_arch": "v8-M.mainline",
+        "Tag_CPU_arch_profile": "Microcontroller",
+        "Tag_THUMB_ISA_use": "Yes",
+        "Tag_FP_arch": "FPv5/FP-D16 for ARMv8",
+        "Tag_ABI_PCS_wchar_t": "4",
+        "Tag_ABI_FP_denormal": "Needed",
+        "Tag_ABI_FP_exceptions": "Needed",
+        "Tag_ABI_FP_number_model": "IEEE 754",
+        "Tag_ABI_align_needed": "8-byte",
+        "Tag_ABI_enum_size": "small",
+        "Tag_ABI_HardFP_use": "SP only",
+        "Tag_ABI_VFP_args": "VFP registers",
+        "Tag_ABI_optimization_goals": "Aggressive Size",
+        "Tag_CPU_unaligned_access": "v6",
+        "Tag_DSP_extension": "Allowed"
+      },
+      "after": {
+        "Tag_CPU_name": "8-M.MAIN",
+        "Tag_CPU_arch": "v8-M.mainline",
+        "Tag_CPU_arch_profile": "Microcontroller",
+        "Tag_THUMB_ISA_use": "Yes",
+        "Tag_FP_arch": "FPv5/FP-D16 for ARMv8",
+        "Tag_ABI_PCS_wchar_t": "4",
+        "Tag_ABI_FP_denormal": "Needed",
+        "Tag_ABI_FP_exceptions": "Needed",
+        "Tag_ABI_FP_number_model": "IEEE 754",
+        "Tag_ABI_align_needed": "8-byte",
+        "Tag_ABI_enum_size": "small",
+        "Tag_ABI_HardFP_use": "SP only",
+        "Tag_ABI_VFP_args": "VFP registers",
+        "Tag_ABI_optimization_goals": "Aggressive Size",
+        "Tag_CPU_unaligned_access": "v6",
+        "Tag_ABI_FP_16bit_format": "IEEE 754",
+        "Tag_DSP_extension": "Allowed"
+      }
+    }
+  ],
+  "shared_hook_keys": 203,
+  "compatibility": "unknown",
+  "signature_changes": null
+}

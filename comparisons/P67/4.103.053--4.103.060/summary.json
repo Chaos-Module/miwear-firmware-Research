@@ -1,0 +1,34 @@
+{
+  "device": "P67",
+  "from": "4.103.053",
+  "to": "4.103.060",
+  "from_sha256": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+  "to_sha256": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+  "functions_before": 52475,
+  "functions_after": 54975,
+  "matched": 41283,
+  "moved": 25704,
+  "match_methods": {
+    "unique_table_and_name": 627,
+    "identical_module_and_offset": 15074,
+    "unique_normalized_prefix": 25582
+  },
+  "unmatched_before": 11192,
+  "unmatched_after": 13692,
+  "interface_pairs": 634,
+  "stable_prefixes": 634,
+  "changed_prefixes": 0,
+  "moved_interfaces": 634,
+  "unique_keys_added": 0,
+  "unique_keys_removed": 0,
+  "rename_candidates": 0,
+  "module_changes": {
+    "changed": 139,
+    "added": 47,
+    "removed": 4
+  },
+  "abi_differences": [],
+  "shared_hook_keys": 203,
+  "compatibility": "unknown",
+  "signature_changes": null
+}

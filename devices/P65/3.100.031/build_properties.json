@@ -1,0 +1,90 @@
+[
+  {
+    "binary": "vela_ap.bin!romfs@2fea5c!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.100.031"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@2fea5c!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 3,
+    "key": "ro.build.id",
+    "value": "3.100.031"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@2fea5c!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "watch"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@2fea5c!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 5,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_resource.bin!vendor/factory/vela_factory.bin!romfs@47f090!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.100.031"
+  },
+  {
+    "binary": "vela_resource.bin!vendor/factory/vela_factory.bin!romfs@47f090!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 3,
+    "key": "ro.build.id",
+    "value": "3.100.031"
+  },
+  {
+    "binary": "vela_resource.bin!vendor/factory/vela_factory.bin!romfs@47f090!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "watch"
+  },
+  {
+    "binary": "vela_resource.bin!vendor/factory/vela_factory.bin!romfs@47f090!build.prop",
+    "binary_sha256": "593b05440a67720c201d90871aa4d94ad46d58638662e1179d52144682bd7cd4",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 5,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_resource.bin!quickapp/build.prop",
+    "binary_sha256": "23e1601ec2cef6a724365d350300dbf8974487504c8276f93a534871bf7dd46a",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "watch"
+  },
+  {
+    "binary": "vela_resource.bin!quickapp/build.prop",
+    "binary_sha256": "23e1601ec2cef6a724365d350300dbf8974487504c8276f93a534871bf7dd46a",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 5,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_resource.bin!quickapp/build.prop",
+    "binary_sha256": "23e1601ec2cef6a724365d350300dbf8974487504c8276f93a534871bf7dd46a",
+    "firmware_sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+    "line": 6,
+    "key": "ro.product.device.screendensity",
+    "value": "2"
+  }
+]

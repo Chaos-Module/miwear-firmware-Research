@@ -1,0 +1,202 @@
+[
+  {
+    "binary": "vela_ap.bin!romfs@c00e84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.101.043"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@c00e84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 2,
+    "key": "ro.build.customer_version",
+    "value": "CONBINE_LTALM078_T3.101.043_08041658"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@c00e84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 3,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@c00e84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@c00e84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 6,
+    "key": "ro.build.id",
+    "value": "CONBINE_LTALM078_T3.101.043"
+  },
+  {
+    "binary": "vela_bl2.bin!romfs@68514!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.101.043"
+  },
+  {
+    "binary": "vela_bl2.bin!romfs@68514!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 2,
+    "key": "ro.build.customer_version",
+    "value": "CONBINE_LTALM078_T"
+  },
+  {
+    "binary": "vela_bl2.bin!romfs@68514!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 3,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_bl2.bin!romfs@68514!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  },
+  {
+    "binary": "vela_bl2.bin!romfs@68514!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 6,
+    "key": "ro.build.id",
+    "value": "CONBINE_LTALM078_T3.101.043"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6e8c0!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.101.043"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6e8c0!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 2,
+    "key": "ro.build.customer_version",
+    "value": "CONBINE_LTALM078_T"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6e8c0!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 3,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6e8c0!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6e8c0!build.prop",
+    "binary_sha256": "c579f94be526cf5ea909f9d37620392a443c78809b9742d21abe27003a6a214b",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 6,
+    "key": "ro.build.id",
+    "value": "CONBINE_LTALM078_T3.101.043"
+  },
+  {
+    "binary": "vela_resource.bin!prebuild/vela_factory.bin!romfs@235f84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.101.043"
+  },
+  {
+    "binary": "vela_resource.bin!prebuild/vela_factory.bin!romfs@235f84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 2,
+    "key": "ro.build.customer_version",
+    "value": "CONBINE_LTALM078_T3.101.043_08041658"
+  },
+  {
+    "binary": "vela_resource.bin!prebuild/vela_factory.bin!romfs@235f84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 3,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_resource.bin!prebuild/vela_factory.bin!romfs@235f84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  },
+  {
+    "binary": "vela_resource.bin!prebuild/vela_factory.bin!romfs@235f84!build.prop",
+    "binary_sha256": "446890f3976e83b0e3674e0424877af7f977007503ea3faf4f5ef8753a10317f",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 6,
+    "key": "ro.build.id",
+    "value": "CONBINE_LTALM078_T3.101.043"
+  },
+  {
+    "binary": "vela_resource.bin!build.prop",
+    "binary_sha256": "fcee5a7cb5909e63935abda98b12da00b1142e654f1adf5b69ede5d2a4981566",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.101.043"
+  },
+  {
+    "binary": "vela_resource.bin!build.prop",
+    "binary_sha256": "fcee5a7cb5909e63935abda98b12da00b1142e654f1adf5b69ede5d2a4981566",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 2,
+    "key": "ro.build.customer_version",
+    "value": "CONBINE_LTALM078_T3.101.043_08041658"
+  },
+  {
+    "binary": "vela_resource.bin!build.prop",
+    "binary_sha256": "fcee5a7cb5909e63935abda98b12da00b1142e654f1adf5b69ede5d2a4981566",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 3,
+    "key": "ro.product.device.screenshape",
+    "value": "rect"
+  },
+  {
+    "binary": "vela_resource.bin!build.prop",
+    "binary_sha256": "fcee5a7cb5909e63935abda98b12da00b1142e654f1adf5b69ede5d2a4981566",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 4,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  },
+  {
+    "binary": "vela_resource.bin!build.prop",
+    "binary_sha256": "fcee5a7cb5909e63935abda98b12da00b1142e654f1adf5b69ede5d2a4981566",
+    "firmware_sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+    "line": 6,
+    "key": "ro.build.id",
+    "value": "CONBINE_LTALM078_T3.101.043"
+  }
+]

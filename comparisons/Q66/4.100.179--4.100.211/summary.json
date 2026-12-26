@@ -1,0 +1,33 @@
+{
+  "device": "Q66",
+  "from": "4.100.179",
+  "to": "4.100.211",
+  "from_sha256": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+  "to_sha256": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+  "functions_before": 40835,
+  "functions_after": 41102,
+  "matched": 30743,
+  "moved": 22587,
+  "match_methods": {
+    "unique_table_and_name": 533,
+    "identical_module_and_offset": 7544,
+    "unique_normalized_prefix": 22666
+  },
+  "unmatched_before": 10092,
+  "unmatched_after": 10359,
+  "interface_pairs": 540,
+  "stable_prefixes": 539,
+  "changed_prefixes": 1,
+  "moved_interfaces": 537,
+  "unique_keys_added": 0,
+  "unique_keys_removed": 0,
+  "rename_candidates": 0,
+  "module_changes": {
+    "changed": 61,
+    "added": 21
+  },
+  "abi_differences": [],
+  "shared_hook_keys": 203,
+  "compatibility": "unknown",
+  "signature_changes": null
+}

@@ -131,11 +131,7 @@ def classify(d, name):
         return "elf"
     if d.startswith(b"!<arch>\n"):
         return "ar"
-    if (
-        d[:4] in (b"\xff" * 4, b"\x1c\xecW\xbe")
-        and d[4:8] == b"\0\0\5\0"
-        and b"CHIP=best" in d
-    ):
+    if d[:4] in (b"\xff" * 4, b"\x1c\xecW\xbe") and d[4:8] == b"\0\0\5\0" and b"CHIP=best" in d:
         return "bes-image"
     if d.startswith(b"\x89PNG\r\n\x1a\n"):
         return "png"
@@ -143,9 +139,7 @@ def classify(d, name):
         return "jpeg"
     if d.startswith(b"RIFF") and d[8:12] in (b"WEBP", b"WAVE"):
         return d[8:12].decode().lower()
-    if d[:4] in (b"OTTO", b"ttcf") or (
-        d[:4] == b"\x00\x01\x00\x00" and b"cmap" in d[:1024]
-    ):
+    if d[:4] in (b"OTTO", b"ttcf") or (d[:4] == b"\x00\x01\x00\x00" and b"cmap" in d[:1024]):
         return "font"
     if d.startswith(b"\x1f\x8b\x08"):
         return "gzip"
@@ -175,19 +169,14 @@ def classify(d, name):
 
 
 def entropy(d):
-    return round(
-        -sum((n / len(d)) * math.log2(n / len(d)) for n in Counter(d).values()), 5
-    )
+    return round(-sum((n / len(d)) * math.log2(n / len(d)) for n in Counter(d).values()), 5)
 
 
 def outer(d):
     require(len(d) >= 92, "outer header")
     a, na, b, nb = struct.unpack_from("<4I", d, 76)
     require(
-        a == 92
-        and b == a + na + 4
-        and b + nb + 4 <= len(d)
-        and d[b : b + 4] == b"ZZZ~",
+        a == 92 and b == a + na + 4 and b + nb + 4 <= len(d) and d[b : b + 4] == b"ZZZ~",
         "outer lengths",
     )
     for name, start, size in [("segment-0", a, na), ("table", b, nb)]:
@@ -195,9 +184,7 @@ def outer(d):
         yield (
             name,
             d[start : start + size],
-            dict(
-                method="MiWear-outer", parent_offset=start, crc32=u32(d, start + size)
-            ),
+            dict(method="MiWear-outer", parent_offset=start, crc32=u32(d, start + size)),
         )
     end = b + nb + 4
     if end < len(d):
@@ -303,10 +290,7 @@ def process(row):
             with zipfile.ZipFile(io.BytesIO(d)) as z:
                 require(len(z.filelist) <= MAX_OBJECTS, "ZIP count limit")
                 manifest = {}
-                if (
-                    "ota.json" in z.namelist()
-                    and z.getinfo("ota.json").file_size < 65536
-                ):
+                if "ota.json" in z.namelist() and z.getinfo("ota.json").file_size < 65536:
                     try:
                         ota = json.loads(z.read("ota.json"))
                         rec["ota_version"] = ota.get("sw_version")
@@ -405,10 +389,6 @@ if __name__ == "__main__":
         list(
             pool.map(
                 process,
-                [
-                    r
-                    for r in read(ROOT / "manifests/firmware_checksums.json")
-                    if r["verified"]
-                ],
+                [r for r in read(ROOT / "manifests/firmware_checksums.json") if r["verified"]],
             )
         )

@@ -46,11 +46,7 @@ def blob(digest):
 def save_blob(data, digest):
     path = blob(digest)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if (
-        not path.exists()
-        or path.stat().st_size != len(data)
-        or checksum(path) != digest
-    ):
+    if not path.exists() or path.stat().st_size != len(data) or checksum(path) != digest:
         with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
             f.write(data)
         os.replace(f.name, path)
@@ -69,22 +65,15 @@ def pack(path, rows, *, csv_copy=False):
         def stream(ext):
             target = path.with_name(path.name + ext + ".gz")
             out = stack.enter_context(target.open("wb"))
-            gz = gzip.GzipFile(
-                filename="", fileobj=out, mtime=0, mode="wb", compresslevel=5
-            )
-            return stack.enter_context(
-                io.TextIOWrapper(gz, encoding="utf-8", newline="")
-            )
+            gz = gzip.GzipFile(filename="", fileobj=out, mtime=0, mode="wb", compresslevel=5)
+            return stack.enter_context(io.TextIOWrapper(gz, encoding="utf-8", newline=""))
 
         js = stream(".jsonl")
         csvfile = stream(".csv") if csv_copy else None
         writer = None
         for obj in rows:
             js.write(
-                json.dumps(
-                    obj, ensure_ascii=False, separators=(",", ":"), allow_nan=False
-                )
-                + "\n"
+                json.dumps(obj, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n"
             )
             if csvfile:
                 if writer is None:

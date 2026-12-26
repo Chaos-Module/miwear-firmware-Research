@@ -1,0 +1,26 @@
+[
+  {
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!build.prop",
+    "binary_sha256": "db961d611203d031966ab04d429a2e2c51d2ae170168a843ef6b503dd553a2e3",
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "line": 1,
+    "key": "ro.product.device.screenshape",
+    "value": "2"
+  },
+  {
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!build.prop",
+    "binary_sha256": "db961d611203d031966ab04d429a2e2c51d2ae170168a843ef6b503dd553a2e3",
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "line": 2,
+    "key": "ro.product.device.devicetype",
+    "value": "2"
+  },
+  {
+    "binary": "table!data/ota/app/vela_ap.bin!vela_ap.bin!romfs@56bd2c!build.prop",
+    "binary_sha256": "db961d611203d031966ab04d429a2e2c51d2ae170168a843ef6b503dd553a2e3",
+    "firmware_sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+    "line": 3,
+    "key": "ro.product.device.screendensity",
+    "value": "2.1"
+  }
+]

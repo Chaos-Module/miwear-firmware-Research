@@ -1,0 +1,50 @@
+[
+  {
+    "binary": "vela_ap.bin!romfs@5ad868!build.prop",
+    "binary_sha256": "1a26681f5065eddc587554ce80a746ffe22f49bc9aee2a9bbccd307eafad3d8c",
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "3.1.33"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@5ad868!build.prop",
+    "binary_sha256": "1a26681f5065eddc587554ce80a746ffe22f49bc9aee2a9bbccd307eafad3d8c",
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "line": 2,
+    "key": "ro.product.device.screenshape",
+    "value": "pill-shaped"
+  },
+  {
+    "binary": "vela_ap.bin!romfs@5ad868!build.prop",
+    "binary_sha256": "1a26681f5065eddc587554ce80a746ffe22f49bc9aee2a9bbccd307eafad3d8c",
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "line": 3,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6f8f0!build.prop",
+    "binary_sha256": "f07e26b7e10f84930db48d3d9de0f0bc212f40c84fae2a8580b00cfded071ed7",
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "line": 1,
+    "key": "ro.build.version",
+    "value": "1.0.109"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6f8f0!build.prop",
+    "binary_sha256": "f07e26b7e10f84930db48d3d9de0f0bc212f40c84fae2a8580b00cfded071ed7",
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "line": 2,
+    "key": "ro.product.device.screenshape",
+    "value": "pill-shaped"
+  },
+  {
+    "binary": "vela_ota.bin!romfs@6f8f0!build.prop",
+    "binary_sha256": "f07e26b7e10f84930db48d3d9de0f0bc212f40c84fae2a8580b00cfded071ed7",
+    "firmware_sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+    "line": 3,
+    "key": "ro.product.device.devicetype",
+    "value": "band"
+  }
+]
