@@ -1,0 +1,18 @@
+{
+  "container_format": "zip",
+  "extracted_objects": 5854,
+  "expanded_bytes": 448968705,
+  "formats": {
+    "zip": 1,
+    "text": 51,
+    "bes-image": 2,
+    "romfs": 6,
+    "data": 4997,
+    "elf": 3,
+    "empty": 2,
+    "font": 13,
+    "png": 11,
+    "jpeg": 769
+  },
+  "errors": []
+}

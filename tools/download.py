@@ -1,9 +1,12 @@
 """Get release metadata and verify each full asset before accepting it into the cache."""
 
+import re
+import subprocess
+import time
 from concurrent.futures import ThreadPoolExecutor
-import re, subprocess, time
 from urllib.parse import urlsplit
-from common import ROOT, SOURCES, read, write, checksum, raw
+
+from common import ROOT, SOURCES, checksum, raw, read, write
 
 LOCK = ROOT / "manifests/firmware_checksums.json"
 
